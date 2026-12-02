@@ -1,0 +1,6 @@
+# Personal, never shared
+CLAUDE.local.md
+.claude/settings.local.json
+.env
+notes/
+.DS_Store

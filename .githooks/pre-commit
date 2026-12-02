@@ -1,0 +1,6 @@
+#!/bin/bash
+# Checks exactly what is being saved (the staged files), not what happens to be on disk.
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+git checkout-index -a --prefix="$tmp/"
+python3 -I "$(git rev-parse --show-toplevel)/checks/rules_gate.py" "$tmp"

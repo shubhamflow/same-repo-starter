@@ -1,0 +1,16 @@
+name: rules-check
+# The team's rules check, run on GitHub for every proposal and every change to main.
+# Protection on main requires this check to pass before anything can merge.
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  rules-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the rules check
+        run: python3 -I checks/rules_gate.py .

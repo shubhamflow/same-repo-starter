@@ -1,0 +1,8 @@
+# Replace @YOUR_USERNAME with the GitHub username (or @org/team) that owns these files.
+# Every change needs the maintainer's review: above all the rules, the check, and the automation that runs it.
+*           @YOUR_USERNAME
+/rules/     @YOUR_USERNAME
+/checks/    @YOUR_USERNAME
+/.github/   @YOUR_USERNAME
+/AGENTS.md  @YOUR_USERNAME
+/CLAUDE.md  @YOUR_USERNAME
